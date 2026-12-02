@@ -1,0 +1,42 @@
+[
+  {
+    "channel name": "خبرنامه دانشگاه",
+    "type": "پوشش تمامی کانال ها",
+    "platform": "telegram",
+    "bg":"vip",
+    "url": "https://t.me/azadsaveh_news",
+    "enable": true
+  },
+  {
+    "channel name": "اطلاع رسانی دانشگاه",
+    "type": "",
+    "platform": "eitaa",
+    "bg":"",
+    "url": "https://eitaa.com/uoniazadsaveh",
+    "enable": true
+  },
+    {
+    "channel name": "اطلاع رسانی دانشکده فنی",
+    "type": "",
+    "platform": "eitaa",
+    "bg":"",
+    "url": "https://eitaa.com/ssavvehhfani",
+    "enable": true
+  },
+    {
+    "channel name": "اطلاع رسانی دانشکده علوم انسانی",
+    "type": "",
+    "platform": "eitaa",
+    "bg":"",
+    "url": "https://eitaa.com/amozeshsaveh",
+    "enable": true
+  },
+      {
+    "channel name": "باشگاه پژوهشگران جوان و نخبگان",
+    "type": "",
+    "platform": "eitaa",
+    "bg":"",
+    "url": "https://eitaa.com/savehbpj",
+    "enable": true
+  }
+]
