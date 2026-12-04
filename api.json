@@ -38,5 +38,13 @@
     "bg":"",
     "url": "https://eitaa.com/savehbpj",
     "enable": true
+  },
+  {
+    "channel name": "ربات خبرنامه",
+    "type": "",
+    "platform": "telegram",
+    "bg":"",
+    "url": "https://t.me/azadsaveh_news",
+    "enable": false
   }
 ]
